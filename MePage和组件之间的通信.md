@@ -11,3 +11,6 @@ renderjs支持通过jsx描述方式，构建具有交互能力的H5内容，这�
 当某个组件需要与其他组件或者被其他组件引用，组件需要通过属性pageIdx，显式指定其所在的page，或者为定义其id，框架都会将组件登记到page，让其能够在相互定位：
 ``<MeTouchTrigger cxt={cxt} pageIdx={0}``
 组件一旦注册后，当page加载，会自动调用注册组件的pageActive和pageDeactive. 
+
+# 触摸控制
+
